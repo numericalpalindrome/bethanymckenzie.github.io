@@ -7,7 +7,7 @@
 <meta name="description" content="Bethany McKenzie: biodesign, sculpture, field drawing, microscopy and sound, rooted in lab and agricultural work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&family=IBM+Plex+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
   --concrete:#e3e0d7;
@@ -21,7 +21,7 @@
   --sun:#e3a321;
   --sun-soft:#f3d27a;
   --rule:2px solid var(--ink);
-  --display:'Archivo Black','Arial Black',Impact,sans-serif;
+  --display:'IBM Plex Mono',ui-monospace,Menlo,monospace;
   --sans:'Archivo',Helvetica,Arial,sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
   --serif:'Cormorant Garamond',Georgia,serif;
@@ -215,6 +215,9 @@ footer .links{display:flex;gap:22px}
 #lb-prev{left:16px}#lb-next{right:16px}
 #lb-close{position:absolute;top:16px;right:16px;background:var(--paper);border:var(--rule);width:40px;height:40px;font-size:18px;cursor:pointer}
 @media (max-width:600px){#lightbox .ctl{top:auto;bottom:16px;transform:none}}
+.brand,.hero-text h1,.sec-num,.sec-head h2,.work-head h3,.tile .cap b,.wip h3{font-weight:600}
+.brand,.hero-text h1,.sec-head h2{letter-spacing:-.03em}
+.tile.wide .thumb span{font-weight:600;letter-spacing:-.03em}
 </style>
 </head>
 <body>
@@ -222,7 +225,7 @@ footer .links{display:flex;gap:22px}
 <header class="mast">
   <div class="wrap">
     <div class="mast-top">
-      <a class="brand" onclick="go('home')"><span>Bethany</span><span>McKenzie<i class="sun-dot"></i></span></a>
+      <a class="brand" onclick="go('home')"><span>Bethany</span><span>McKenzie</span></a>
       <div class="mast-meta">Artist &amp; Naturalist<br>Biodesign · Field · Sound<br>Southern Oregon</div>
     </div>
   </div>
@@ -246,11 +249,10 @@ footer .links{display:flex;gap:22px}
   <section class="page" id="page-home">
     <div class="hero">
       <div class="hero-text">
-        <div class="sun-disc" aria-hidden="true"></div>
         <h1>Research, <em>felt</em> as form.</h1>
-        <p>Sculpture, field drawing, microscopy and sound drawn from lab benches, orchards and forest floors. Work that treats science as something living, warm and shared.</p>
+        <p>Sculpture, field drawing, microscopy and sound drawn from orchards, forests and fields. Work that treats science as something living, warm and shared.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1">
-          <span class="tag sun">Biodesign</span><span class="tag">Plant pathology</span><span class="tag">Mycology</span><span class="tag moss">Field work</span>
+          <span class="tag sun">Biodesign</span><span class="tag">Mycology</span><span class="tag moss">Field work</span>
         </div>
       </div>
       <div class="hero-img">
@@ -263,8 +265,8 @@ footer .links{display:flex;gap:22px}
       <a class="tile" onclick="go('sculpture')"><div class="thumb"><img src="Screenshot_2026-04-08_at_7_47_54_PM.png" alt=""></div><div class="cap"><b>Sculpture</b><span>01</span></div></a>
       <a class="tile" onclick="go('photography')"><div class="thumb"><img src="field-reference-bartlett-pear.png" alt=""></div><div class="cap"><b>Photo &amp; Light</b><span>02</span></div></a>
       <a class="tile" onclick="go('scannography')"><div class="thumb"><img src="scannography/jaw-dark.jpg" alt="" style="object-position:50% 62%"></div><div class="cap"><b>Scannography</b><span>03</span></div></a>
-      <a class="tile" onclick="go('sketchbook')"><div class="thumb"><img class="ink" src="sketchbook/hen-of-the-woods.jpg" alt=""></div><div class="cap"><b>Sketchbook</b><span>04 · 11 drawings</span></div></a>
-      <a class="tile" onclick="go('progress')"><div class="thumb placeholder" style="min-height:0"><span class="tag sun">On the bench</span></div><div class="cap"><b>In Progress</b><span>05</span></div></a>
+      <a class="tile" onclick="go('sketchbook')"><div class="thumb"><img class="ink" src="sketchbook/lions-mane.jpg" alt=""></div><div class="cap"><b>Sketchbook</b><span>04 · 10 drawings</span></div></a>
+      <a class="tile" onclick="go('progress')"><div class="thumb placeholder" style="min-height:0"><span class="tag sun">In progress</span></div><div class="cap"><b>In Progress</b><span>05</span></div></a>
       <a class="tile" onclick="go('sound')"><div class="thumb" style="background:var(--moss);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 200 80" width="70%" aria-hidden="true"><g fill="none" stroke="#f3d27a" stroke-width="3" stroke-linecap="round"><path d="M5 40h10l6-18 8 36 8-50 8 62 8-44 8 28 8-20 8 12 8-6h10"/><path d="M110 40h10l5-10 6 20 6-26 6 30 6-18 6 8h30" stroke="#c3cd96"/></g></svg></div><div class="cap"><b>Sound</b><span>06 · Viscerebral</span></div></a>
       <a class="tile wide" onclick="go('about')"><div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--sun)"><span style="font-family:var(--display);font-size:clamp(40px,6vw,72px);line-height:.85;text-transform:uppercase;text-align:center">About<br>&amp; contact</span></div><div class="cap"><b>About</b><span>07</span></div></a>
     </div>
@@ -279,10 +281,10 @@ footer .links{display:flex;gap:22px}
       <div class="work-body">
         <div class="gallery">
           <figure class="wide" onclick="lb(this)"><img src="Screenshot_2026-04-08_at_7_48_55_PM.png" alt="Action Threshold, finished sculpture"><figcaption>Action Threshold, paper clay, wire, adhesives, acrylic paint.</figcaption></figure>
-          <figure onclick="lb(this)"><img src="field-reference-bartlett-pear.png" alt="Field reference, Bartlett pear"><figcaption>Field reference. Bartlett pear, SOREC.</figcaption></figure>
+          <figure onclick="lb(this)"><img src="field-reference-bartlett-pear.png" alt="Field reference, Bartlett pear"><figcaption>Field reference. Bartlett pear.</figcaption></figure>
           <figure onclick="lb(this)"><img src="Screenshot_2026-04-08_at_7_47_54_PM.png" alt="Process, wire skeleton"><figcaption>Process. Wire skeleton, masking tape.</figcaption></figure>
           <figure class="wide" onclick="lb(this)"><img src="Screenshot_2026-04-08_at_7_47_41_PM.png" alt="Process, paper clay"><figcaption>Process. Paper clay.</figcaption></figure>
-          <figure onclick="lb(this)"><img src="work/action-threshold-installed.jpg" alt="Action Threshold, installed on a pedestal" style="aspect-ratio:3/4;object-position:50% 40%"><figcaption>Installed. Art About Agriculture.</figcaption></figure>
+          <figure onclick="lb(this)"><img src="work/action-threshold-installed.jpg" alt="Action Threshold on a pedestal" style="aspect-ratio:3/4;object-position:50% 40%"><figcaption>Art About Agriculture.</figcaption></figure>
           <figure onclick="lb(this)"><img src="work/action-threshold-label.jpg" alt="Action Threshold, exhibition label" style="aspect-ratio:3/4;object-position:50% 50%"><figcaption>Exhibition label.</figcaption></figure>
         </div>
         <div class="text">
@@ -295,11 +297,11 @@ footer .links{display:flex;gap:22px}
       </div>
     </article>
     <article class="work">
-      <div class="work-head"><h3>Dandelion Hat</h3><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag moss">Wearable</span></div></div>
+      <div class="work-head"><h3>Dandelion Headband</h3><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag moss">Wearable</span></div></div>
       <div class="work-body solo"><div class="gallery">
-          <figure onclick="lb(this)"><img src="work/dandelion-hat-day.jpg" alt="Dandelion Hat, worn outdoors" loading="lazy"></figure>
-          <figure onclick="lb(this)"><img src="work/dandelion-hat-night.jpg" alt="Dandelion Hat, worn at night" loading="lazy"></figure>
-          <figure onclick="lb(this)"><img src="work/dandelion-hat-mirror.jpg" alt="Dandelion Hat, seen from below" loading="lazy"></figure>
+          <figure onclick="lb(this)" data-cap=""><img src="work/dandelion-hat-day.jpg" alt="Dandelion Headband, worn outdoors" loading="lazy"></figure>
+          <figure onclick="lb(this)" data-cap=""><img src="work/dandelion-hat-night.jpg" alt="Dandelion Headband, worn at night" loading="lazy"></figure>
+          <figure onclick="lb(this)" data-cap=""><img src="work/dandelion-hat-mirror.jpg" alt="Dandelion Headband, seen from below" loading="lazy"></figure>
         </div></div>
     </article>
 
@@ -347,8 +349,8 @@ footer .links{display:flex;gap:22px}
       <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/jaw-grey.jpg" alt="Flatbed scan of two jawbone halves over leaves, grey background"></figure>
       <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/jaw-dark.jpg" alt="Flatbed scan of two jawbone halves over leaves, black background"></figure>
       <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/stones.jpg" alt="Flatbed scan of dozens of small stone and quartz fragments"></figure>
-      <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/legs.jpg" alt="Flatbed scan of legs, blurred and stretched"></figure>
-      <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/hair.jpg" alt="Flatbed scan of a face and dark hair"></figure>
+      <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/legs.jpg" alt="Flatbed scan of hands, blurred and stretched"></figure>
+      <figure class="scan" onclick="lb(this)"><img loading="lazy" src="scannography/hair.jpg" alt="Flatbed scan of a face"></figure>
     </div>
   </section>
 
@@ -368,7 +370,7 @@ footer .links{display:flex;gap:22px}
 
   <!-- ══ 04 IN PROGRESS ══ -->
   <section class="page" id="page-progress">
-    <div class="sec-head"><div class="sec-num">05</div><h2>In Progress</h2><div class="meta">On the bench now · process notes</div></div>
+    <div class="sec-head"><div class="sec-num">05</div><h2>In Progress</h2><div class="meta">Works in development · process notes</div></div>
     <p class="lede">Work in development: materials testing, prototypes and ideas still growing.</p>
     <div class="wip-grid" id="wip-grid">
       <!-- Stage bar: 4 segments = Idea · Research · Making · Finishing. Mark finished ones "done", current one "now". -->
@@ -382,7 +384,7 @@ footer .links{display:flex;gap:22px}
 
   <!-- ══ 05 SOUND ══ -->
   <section class="page" id="page-sound">
-    <div class="sec-head"><div class="sec-num">06</div><h2>Sound</h2><div class="meta">Viscerebral · ambient · experimental · field recordings</div></div>
+    <div class="sec-head"><div class="sec-num">06</div><h2>Sound</h2></div>
     <p class="lede">Ambient, experimental, and field recordings.</p>
     <div class="sound-frame">
       <iframe id="sc-main" height="450" scrolling="no" allow="autoplay" title="Viscerebral on SoundCloud"
@@ -404,7 +406,7 @@ footer .links{display:flex;gap:22px}
         <dl>
           <dt>Based</dt><dd>Southern Oregon</dd>
           <dt>Practice</dt><dd>Biodesign · sculpture · drawing · sound</dd>
-          <dt>Background</dt><dd>Biology · plant pathology · agriculture</dd>
+          <dt>Background</dt><dd>Biology · agriculture</dd>
           <dt>Contact</dt><dd><a href="mailto:mckenziebethany8@gmail.com">mckenziebethany8@gmail.com</a></dd>
           <dt>Listen</dt><dd><a href="https://soundcloud.com/viscerebral" target="_blank" rel="noopener">soundcloud / viscerebral</a></dd>
           <dt>Support</dt><dd><a href="https://buymeacoffee.com/BethanyMckenzie" target="_blank" rel="noopener">Buy me a coffee</a></dd>
@@ -443,17 +445,16 @@ footer .links{display:flex;gap:22px}
    To add a drawing: put the image in /sketchbook and add a line here.
    dark:true = drawn on black paper. cat: "fungi" or "plants". */
 var SKETCHES = [
-  {f:'hen-of-the-woods.jpg',   t:'Hen of the Woods',   m:'Ink, grey wash', cat:'fungi'},
   {f:'cleavers.jpg',           t:'Cleavers',           m:'Ink, grey wash', cat:'plants'},
-  {f:'spotted-caps-inverse.jpg',t:'Untitled (two caps), inverse', m:'White ink on black', cat:'fungi', dark:true},
+  {f:'spotted-caps-inverse.jpg',t:'Old Man of the Woods, inverse', m:'White ink on black', cat:'fungi', dark:true},
   {f:'lions-mane.jpg',         t:"Lion's Mane",        m:'Ink', cat:'fungi'},
   {f:'dandelion-leaves.jpg',   t:'Dandelion Leaves',   m:'Ink, grey wash', cat:'plants'},
   {f:'oyster.jpg',             t:'Oyster',             m:'Ink', cat:'fungi'},
   {f:'thistle.jpg',            t:'Untitled (thistle)', m:'White pencil on black', cat:'plants', dark:true},
   {f:'field-blewit.jpg',       t:'Field Blewit',       m:'Ink, grey wash', cat:'fungi'},
   {f:'prickly-pear-pad.jpg',   t:'Untitled (prickly pear pad)', m:'Ink, grey wash', cat:'plants'},
-  {f:'three-caps.jpg',         t:'Untitled (three caps)', m:'Ink, grey wash', cat:'fungi'},
-  {f:'spotted-caps.jpg',       t:'Untitled (two caps)', m:'Ink', cat:'fungi'}
+  {f:'three-caps.jpg',         t:'Russula', m:'Ink, grey wash', cat:'fungi'},
+  {f:'spotted-caps.jpg',       t:'Old Man of the Woods', m:'Ink', cat:'fungi'}
 ];
 (function buildSketchbook(){
   var g=document.getElementById('sb-grid'), html='';
@@ -504,7 +505,7 @@ function lb(fig){
   document.getElementById('lightbox').classList.add('open');
 }
 function lbShow(){
-  var f=lbSet[lbI], img=f.querySelector('img'), cap=f.dataset.cap||(f.querySelector('figcaption')||{}).textContent||img.alt;
+  var f=lbSet[lbI], img=f.querySelector('img'), cap=f.hasAttribute('data-cap')?f.dataset.cap:((f.querySelector('figcaption')||{}).textContent||img.alt);
   document.getElementById('lb-img').src=img.src; document.getElementById('lb-img').alt=img.alt;
   document.getElementById('lb-cap').textContent=cap;
   document.getElementById('lb-frame').classList.toggle('dark',f.classList.contains('dark'));
