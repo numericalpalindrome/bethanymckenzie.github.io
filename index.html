@@ -10,16 +10,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=IBM+Plex+Mono:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --concrete:#e3e0d7;
-  --concrete-2:#d4d0c4;
-  --paper:#f4f2ec;
-  --ink:#1c1d1a;
-  --ink-mid:#45473f;
-  --ink-light:#6f7166;
-  --moss:#3f5a2e;
-  --lichen:#c3cd96;
-  --sun:#e3a321;
-  --sun-soft:#f3d27a;
+  --concrete:#e3e4e5;
+  --concrete-2:#d3d5d7;
+  --paper:#f5f5f4;
+  --ink:#2b2e32;
+  --ink-mid:#50555a;
+  --ink-light:#7b8085;
+  --moss:#7d8a92;
+  --lichen:#d9dde0;
+  --sun:#d3d8db;
+  --sun-soft:#e4e7e9;
   --rule:2px solid var(--ink);
   --display:'IBM Plex Mono',ui-monospace,Menlo,monospace;
   --sans:'Archivo',Helvetica,Arial,sans-serif;
@@ -109,7 +109,7 @@ nav.main a.on .n{color:var(--sun)}
 @media (max-width:520px){.tiles{grid-template-columns:1fr}}
 
 .tile.wide{grid-column:1/-1}
-.tile.wide .thumb{aspect-ratio:auto;height:200px}
+.tile.wide .thumb{aspect-ratio:auto;height:84px}
 .scan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .scan{aspect-ratio:29/40;border:var(--rule);overflow:hidden;cursor:zoom-in;background:var(--ink);transition:transform .2s,box-shadow .2s}
 .scan:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--moss)}
@@ -267,8 +267,8 @@ footer .links{display:flex;gap:22px}
       <a class="tile" onclick="go('scannography')"><div class="thumb"><img src="scannography/jaw-dark.jpg" alt="" style="object-position:50% 62%"></div><div class="cap"><b>Scannography</b><span>03</span></div></a>
       <a class="tile" onclick="go('sketchbook')"><div class="thumb"><img class="ink" src="sketchbook/lions-mane.jpg" alt=""></div><div class="cap"><b>Sketchbook</b><span>04 · 10 drawings</span></div></a>
       <a class="tile" onclick="go('progress')"><div class="thumb placeholder" style="min-height:0"><span class="tag sun">In progress</span></div><div class="cap"><b>In Progress</b><span>05</span></div></a>
-      <a class="tile" onclick="go('sound')"><div class="thumb" style="background:var(--moss);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 200 80" width="70%" aria-hidden="true"><g fill="none" stroke="#f3d27a" stroke-width="3" stroke-linecap="round"><path d="M5 40h10l6-18 8 36 8-50 8 62 8-44 8 28 8-20 8 12 8-6h10"/><path d="M110 40h10l5-10 6 20 6-26 6 30 6-18 6 8h30" stroke="#c3cd96"/></g></svg></div><div class="cap"><b>Sound</b><span>06 · Viscerebral</span></div></a>
-      <a class="tile wide" onclick="go('about')"><div class="thumb" style="display:flex;align-items:center;justify-content:center;background:var(--sun)"><span style="font-family:var(--display);font-size:clamp(40px,6vw,72px);line-height:.85;text-transform:uppercase;text-align:center">About<br>&amp; contact</span></div><div class="cap"><b>About</b><span>07</span></div></a>
+      <a class="tile" onclick="go('sound')"><div class="thumb"><img src="sound/tunnel.jpg" alt="Sound" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div><div class="cap"><b>Sound</b><span>06 · Viscerebral</span></div></a>
+      <a class="tile wide" onclick="go('about')"><div class="cap"><b>About &amp; contact</b><span>07</span></div></a>
     </div>
   </section>
 
@@ -388,7 +388,7 @@ footer .links{display:flex;gap:22px}
     <p class="lede">Ambient, experimental, and field recordings.</p>
     <div class="sound-frame">
       <iframe id="sc-main" height="450" scrolling="no" allow="autoplay" title="Viscerebral on SoundCloud"
-        data-src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/viscerebral&color=%23e3a321&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>
+        data-src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/viscerebral&color=%237d8a92&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>
     </div>
     <a class="btn" href="https://soundcloud.com/viscerebral" target="_blank" rel="noopener">Open on SoundCloud →</a>
   </section>
@@ -428,7 +428,7 @@ footer .links{display:flex;gap:22px}
 
 <div id="mini-player">
   <span class="lbl">♪ Viscerebral</span>
-  <iframe id="mini-sc" title="SoundCloud mini player" allow="autoplay" data-src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/viscerebral&color=%23e3a321&auto_play=false&show_user=false&visual=false"></iframe>
+  <iframe id="mini-sc" title="SoundCloud mini player" allow="autoplay" data-src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/viscerebral&color=%237d8a92&auto_play=false&show_user=false&visual=false"></iframe>
   <button id="mini-close" aria-label="Close player">✕</button>
 </div>
 
