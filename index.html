@@ -182,14 +182,14 @@ nav.main a.on .n{color:var(--sun)}
 .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
 
 /* ── ABOUT ── */
-.about{display:grid;grid-template-columns:1fr 320px;gap:clamp(24px,5vw,64px)}
+.about{display:block;max-width:480px}
 .about aside{border:var(--rule);background:var(--paper);align-self:start}
 .about aside dl{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
 .about aside dt{padding:10px 14px 2px;color:var(--ink-light)}
 .about aside dd{padding:0 14px 10px;border-bottom:1.5px solid var(--ink);color:var(--ink)}
 .about aside dd:last-child{border-bottom:none}
 .about aside a{text-decoration:none;border-bottom:1.5px solid var(--sun)}
-@media (max-width:860px){.about{grid-template-columns:1fr}}
+
 
 /* ── FOOTER ── */
 footer{border-top:var(--rule);background:var(--ink);color:var(--paper)}
@@ -277,14 +277,6 @@ footer .links{display:flex;gap:22px}
         </div>
       </div>
     </article>
-    <article class="work">
-      <div class="work-head"><h3>Dandelion Headband</h3><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag moss">Wearable</span></div></div>
-      <div class="work-body solo"><div class="gallery">
-          <figure onclick="lb(this)" data-cap=""><img src="work/dandelion-hat-day.jpg" alt="Dandelion Headband, worn outdoors" loading="lazy"></figure>
-          <figure onclick="lb(this)" data-cap=""><img src="work/dandelion-hat-night.jpg" alt="Dandelion Headband, worn at night" loading="lazy"></figure>
-          <figure onclick="lb(this)" data-cap=""><img src="work/dandelion-hat-mirror.jpg" alt="Dandelion Headband, seen from below" loading="lazy"></figure>
-        </div></div>
-    </article>
 
     <article class="work">
       <div class="work-head"><h3>Burr Vest</h3><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="tag moss">Wearable</span></div></div>
@@ -328,20 +320,11 @@ footer .links{display:flex;gap:22px}
 
   <!-- ══ 04 ABOUT ══ -->
   <section class="page" id="page-about">
-    <div class="sec-head"><div class="sec-num">04</div><h2>About</h2><div class="meta">Artist · naturalist · biology technician</div></div>
+    <div class="sec-head"><div class="sec-num">04</div><h2>About</h2></div>
     <div class="about">
-      <div class="prose">
-        <p>Bethany McKenzie is an artist, naturalist, and biology technician based in Southern Oregon. Her practice grows out of laboratory and agricultural work: culturing fungi and bacteria, preparing media, and running long-term field trials in orchards.</p>
-        <p>She treats that work as art. The forms on a culture plate, a blighted pear branch, or a bracket fungus on a log are worth looking at closely, and the results of research can be more than data. Her pieces translate it into something felt.</p>
-        <p>She believes scientific culture doesn't need to be sterile to be unbiased and translatable. She is building a biodesign practice that works with living materials, electronics and solar power, aiming for work that is beautiful, tells a story, and takes part in the ecologies and communities it comes from.</p>
-      </div>
       <aside>
         <dl>
-          <dt>Based</dt><dd>Southern Oregon</dd>
-          <dt>Practice</dt><dd>Biodesign · sculpture · drawing · sound</dd>
-          <dt>Background</dt><dd>Biology · agriculture</dd>
           <dt>Contact</dt><dd><a href="mailto:mckenziebethany8@gmail.com">mckenziebethany8@gmail.com</a></dd>
-          <dt>Listen</dt><dd><a href="https://soundcloud.com/viscerebral" target="_blank" rel="noopener">soundcloud / viscerebral</a></dd>
           <dt>Support</dt><dd><a href="https://buymeacoffee.com/BethanyMckenzie" target="_blank" rel="noopener">Buy me a coffee</a></dd>
         </dl>
       </aside>
